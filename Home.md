@@ -20,37 +20,37 @@ Welcome to the babyos wiki!
 # 再记流水帐——成长历程
 1. 预备知识：学习AT&T汇编
     1）
-    1. [Linux 下 AT&T汇编 - Hello World（2012-12-19 01:53）](http://blog.csdn.net/guzhou_diaoke/article/details/8318244)
+    * [Linux 下 AT&T汇编 - Hello World（2012-12-19 01:53）](http://blog.csdn.net/guzhou_diaoke/article/details/8318244)
     2）
-    1. [使用GDB 调试AT&T 汇编（2012-12-19 19:28）](http://blog.csdn.net/guzhou_diaoke/article/details/8333196)
+    * [使用GDB 调试AT&T 汇编（2012-12-19 19:28）](http://blog.csdn.net/guzhou_diaoke/article/details/8333196)
     3）
-    1. [AT&T 汇编调用C库函数（2012-12-20 00:42）](http://blog.csdn.net/guzhou_diaoke/article/details/8334599)
+    * [AT&T 汇编调用C库函数（2012-12-20 00:42）](http://blog.csdn.net/guzhou_diaoke/article/details/8334599)
     4）
     1. [AT&T 汇编数据传送（2012-12-20 02:28）](http://blog.csdn.net/guzhou_diaoke/article/details/8336907)
     5）
-    1. [AT&T 汇编控制执行流程及与高级语言的转换（2012-12-21 21:15）](http://blog.csdn.net/guzhou_diaoke/article/details/8353504)
+    * [AT&T 汇编控制执行流程及与高级语言的转换（2012-12-21 21:15）](http://blog.csdn.net/guzhou_diaoke/article/details/8353504)
     6）
-    1. [AT&T汇编处理字符串（2012-12-22 01:48）](http://blog.csdn.net/guzhou_diaoke/article/details/8367993)
+    * [AT&T汇编处理字符串（2012-12-22 01:48）](http://blog.csdn.net/guzhou_diaoke/article/details/8367993)
     7）
-    1. [GNU C内联汇编（AT&T语法）（2012-12-23 15:59）](http://blog.csdn.net/guzhou_diaoke/article/details/8393548)
+    * [GNU C内联汇编（AT&T语法）（2012-12-23 15:59）](http://blog.csdn.net/guzhou_diaoke/article/details/8393548)
 
 2. 利用BIOS中断实现显示字符串及绘制图形
     1）
-    [babyos （一）——利用BIOS 中断INT 0x10显示字符和字符串（2012-12-24 01:35）](http://blog.csdn.net/guzhou_diaoke/article/details/8397658)
+    * [babyos （一）——利用BIOS 中断INT 0x10显示字符和字符串（2012-12-24 01:35）](http://blog.csdn.net/guzhou_diaoke/article/details/8397658)
     2）
-    [babyos （二）——使用BIOS以及直接写显存绘制图形（2012-12-25 02:00）](http://blog.csdn.net/guzhou_diaoke/article/details/8428311)
+    * [babyos （二）——使用BIOS以及直接写显存绘制图形（2012-12-25 02:00）](http://blog.csdn.net/guzhou_diaoke/article/details/8428311)
 
 3. 利用BIOS中断读取软盘，采用传入相对扇区号，读取扇区，由相对扇区号计算柱面号、磁道号、扇区号算法由自己实现。
-    [babyos （三）——利用BIOS INT 0x13读取软盘（2012-12-26 02:24）](http://blog.csdn.net/guzhou_diaoke/article/details/8436037)
+    * [babyos （三）——利用BIOS INT 0x13读取软盘（2012-12-26 02:24）](http://blog.csdn.net/guzhou_diaoke/article/details/8436037)
 
 4. 学习VGA及VBE相关知识及其编程，Baby OS 进入高分辨率图形显示模式
-    [babyos （四）—— SVGA、VBE基础与切换到髙分辨率模式（2012-12-29 15:42）](http://blog.csdn.net/guzhou_diaoke/article/details/8450689)
+    * [babyos （四）—— SVGA、VBE基础与切换到髙分辨率模式（2012-12-29 15:42）](http://blog.csdn.net/guzhou_diaoke/article/details/8450689)
 
 5. 跳转到保护模式及显示一个小篆字体的Logo。当小篆那古色古香的字型成功显示在屏幕上时那份发自内心的喜悦是难以言表的，深夜两点多，在群里传了图片，与同道诸君分享。
-    [babyos （五）—— 跳转到保护模式并显示一个LOGO（2012-12-31 00:54）](http://blog.csdn.net/guzhou_diaoke/article/details/8454049)
+    * [babyos （五）—— 跳转到保护模式并显示一个LOGO（2012-12-31 00:54）](http://blog.csdn.net/guzhou_diaoke/article/details/8454049)
 
 6. 成功显示ASCII字符和汉字。在裸机上显示汉字，曾认为是极难的，于是在极少参考资料情况下，自己摸索着实现了的时候，那份成就感也是无与伦比的。显示汉字，这是Baby OS 真正在几乎没有参考资料的情况下，自主实现的第一个功能。
-    [babyos （六）—— 显示ASCII字符和汉字（2013-01-02 20:17）](http://blog.csdn.net/guzhou_diaoke/article/details/8459541)
+    * [babyos （六）—— 显示ASCII字符和汉字（2013-01-02 20:17）](http://blog.csdn.net/guzhou_diaoke/article/details/8459541)
 
 7. 整理图形显示相关代码，将绘图函数放到graphics.c中，点阵字体相关函数放到font.c中，将显示logo的函数放到logo.c中。于是babyos 拥有了自己的基础图形库，当然及其简陋，只有基本画点、画线、画矩形、画字符和汉字、画Logo功能。
 
