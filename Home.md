@@ -1,1 +1,5 @@
 Welcome to the babyos wiki!
+
+自己动手实现一个玩具操作系统，名曰baby os。以baby为名，可爱而且好玩，虽然幼稚，却又生机勃勃。
+
+详细见Pages。
