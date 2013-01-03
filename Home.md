@@ -1,7 +1,7 @@
 Welcome to the babyos wiki!
 
 
-babyos，就翻译作宝贝操作系统吧～
+babyos，就翻译作宝贝/宝宝操作系统吧～
 
 ***
 # 记流水帐——孕育和诞生
