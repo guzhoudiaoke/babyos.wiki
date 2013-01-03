@@ -40,14 +40,15 @@ babyos，就翻译作宝贝操作系统吧～
     * [babyos （六）—— 显示ASCII字符和汉字（2013-01-02 20:17）](http://blog.csdn.net/guzhou_diaoke/article/details/8459541)
 
 7. 整理图形显示相关代码，将绘图函数放到graphics.c中，点阵字体相关函数放到font.c中，将显示logo的函数放到logo.c中。于是babyos 拥有了自己的基础图形库，当然极其简陋，只有基本画点、画填充矩形、画字符和汉字、画Logo功能。
+    * [babyos （七）—— 简易图形库（2013-01-04 02:29）](http://blog.csdn.net/guzhou_diaoke/article/details/8462880)
 
 ***
 
 # 童言无忌，我是baby 我怕谁——很庄重地胡乱写下日后的目标
 1. 图形界面
-    * 实现Bresenham画线算法。以前学图形学时，Opengl实现过，移植到babyos上。
-    * 实现中点画圆算法。以前Opengl也实现过，移植到babyos上来。
-    * 让babyos 尝试使用800x600 24bit显示模式（只为与《30天》不同，没有别的原因）。若实验不成功，则继续使用800x600 8bit显示。
+    * <2013-01-04 01:24>实现Bresenham画线算法。以前学图形学时，Opengl实现过，移植到babyos上。
+    * <2013-01-04 02:12>实现中点画圆算法。以前Opengl也实现过，移植到babyos上来。
+    * 让babyos 尝试使用800x600 24bit显示模式（为了与《30天》不同，且不太喜欢调色板，因为记不住是什么颜色）。若实验不成功，则继续使用800x600 8bit显示。
     * 仿照Linux GNOME 界面，画一个极其简单的界面。
     * 桌面背景。我那个可怜的1.44M引导盘已经用了512KB了，再用下去也不是办法，一张不大的bmp图就够放满一张软盘了。所以决定在不实现文件系统的情况下让Babyos 具有读硬盘功能。然后里面放Bitmap文件。然后让babyos学会显示bitmap文件。
 
