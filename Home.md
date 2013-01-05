@@ -6,7 +6,7 @@ babyos，就翻译作宝贝/宝宝操作系统吧～
 
 ***
 # 憨状可掬——看我可爱吗？这是我最近的样子
-[最新结果](https://github.com/guzhoudiaoke/babyos/blob/master/images/basic_gui.png)
+![最新结果](images/basic_gui.png)
 
 ***
 # 记流水帐——孕育和诞生
