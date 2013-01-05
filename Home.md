@@ -115,6 +115,6 @@ babyos，就翻译作宝贝/宝宝操作系统吧～
 * QQ群：82616767
 
 * 群里的大牛（仅我目前了解的）：
-    * 竹翠萱窗幽——LMOS —— 大牛啊
-    * 瓦利哥——Walleos —— 百度的大神
-    * 依依鸭——eeos —— etk真漂亮，文件系统都换好几个了。。
+    * 竹翠萱窗幽—— [LMOS](http://blog.chinaunix.net/uid/28032128.html) —— 大牛啊
+    * 瓦利哥—— [Walleos](https://github.com/sangwf/walleos/wiki) —— 百度的大神
+    * 依依鸭——eeos —— [etk](http://code.google.com/p/etk-gui/) 真漂亮，文件系统都换好几个了。。
