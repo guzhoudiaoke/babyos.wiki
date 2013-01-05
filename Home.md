@@ -6,7 +6,7 @@ babyos，就翻译作宝贝/宝宝操作系统吧～
 
 ***
 # 最新结果
-![babyos 运行效果](http://my.csdn.net/my/album/detail/1463114#1463114)
+[babyos （八）—— baby知道爱美了，山寨了一件她妈妈（Linux）的裙子——简单图形界面（2013-01-05 18:20）](http://blog.csdn.net/guzhou_diaoke/article/details/8470023)
 
 ***
 # 记流水帐——孕育和诞生
