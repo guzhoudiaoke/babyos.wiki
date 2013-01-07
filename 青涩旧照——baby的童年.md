@@ -1,2 +1,20 @@
-1. 那是我还是个引导扇区，工作在实模式，只能通过BIOS中断绘制一些文字和像素
-![VGA](./wiki/images/0.bios_int10h_06h)
+1. 那是我还是个引导扇区，工作在实模式，只能通过BIOS中断绘制一些文字
+* ![VGA文字模式](./wiki/images/0.bios_int10h_06h.png)
+1. 后来我学会了水用VGA的图形模式，能够显示一些文字和绘制一些像素。那晚是平安夜，我祝大家圣诞快乐
+* ![VGA图形模式](./wiki/images/1.draw_pixels_by_write_video_ram_2.png)
+1. 然后我学会了利用BIOS中断读取软盘扇区
+* ![读取软盘](./wiki/images/2.read_one_sect.png)
+1. 我切换到了800x600 256色显示模式，并尝试绘制了一条直线
+* ![高分辨率](./wiki/images/3.svga.png)
+1. 我将一些数据通过引导盘写入内存，然后显示了一个小篆字体的Logo
+* ![显示Logo](./wiki/images/4.show_logo.png)
+1. 我学会了显示ASCII字符和汉字，并绘制了《笑傲江湖-东方不败》中那首诗，“尘事如潮人如水，只叹江湖几人回。”
+* ![绘制文字](./wiki/images/5.display_string.png)
+1. 我学会了在墙上画一些线和基本的图形
+* ![基本图形](./wiki/images/6.graphics_lib.png)
+1. 我利用基本的图形绘制函数，绘制了一个和我妈妈linux一模一样的窗口～
+* ![绘制窗口](./wiki/images/7.basic_gui.png)
+1. 我学会了绘制bitmap，并且把窗口上的关闭、最大最小化按钮画在了窗口上
+* ![绘制位图](./wiki/images/8.draw_bitmap.png)
+1. 我学会了利用IO端口读硬盘扇区，但没有文件的概念，然后绘制了和妈妈一模一样的桌面，并画了两张画在窗口上
+* ![读取硬盘扇区](./wiki/images/9.cmp_babyos_linux.png)
