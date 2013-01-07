@@ -1,7 +1,7 @@
 1. 那是我还是个引导扇区，工作在实模式，只能通过BIOS中断绘制一些文字
     * ![VGA文字模式](./images/0.bios_int10h_06h.png)
 1. 后来我学会了水用VGA的图形模式，能够显示一些文字和绘制一些像素。那晚是平安夜，我祝大家圣诞快乐
-    * ![VGA图形模式](.images/1.draw_pixels_by_write_video_ram_2.png)
+    * ![VGA图形模式](./images/1.draw_pixels_by_write_video_ram_2.png)
 1. 然后我学会了利用BIOS中断读取软盘扇区
     * ![读取软盘](./images/2.read_one_sect.png)
 1. 我切换到了800x600 256色显示模式，并尝试绘制了一条直线
