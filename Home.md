@@ -122,13 +122,3 @@ babyos，就翻译作宝贝/宝宝操作系统吧～
 1. 《skelix内核代码》
 1. 《Minix内核代码》
 等等
-
-
-***
-# 不是孤军奋战——志趣相投，道不相合，百家争鸣，各放异彩
-* QQ群：82616767
-
-* 群里的大牛（仅我目前了解的）：
-    * 竹翠萱窗幽—— [LMOS](http://blog.chinaunix.net/uid/28032128.html) —— 大牛啊
-    * 瓦利哥—— [Walleos](https://github.com/sangwf/walleos/wiki) —— 百度的大神
-    * 依依鸭——eeos —— [etk](http://code.google.com/p/etk-gui/) 真漂亮，文件系统都换好几个了。。
